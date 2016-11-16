@@ -67,8 +67,9 @@ end
 mkdir -p lib/vagrant-clone
 ```
 * And create cource files as follows
+
+lib/vagrant-clone.rb
 ```
-# lib/vagrant-clone.rb
 module VagrantClone
   class Plugin < Vagrant.plugin("2")
     name 'vagrant-clone'
@@ -78,17 +79,17 @@ module VagrantClone
     end
   end
 end
+```
 
+lib/vagrant-clone/version.rb
 ```
-```
-# lib/vagrant-clone/version.rb
 module VagrantClone
   VERSION = "0.0.1"
 end
+```
 
+lib/vagrant-clone/command.rb
 ```
-```
-# lib/vagrant-clone/command.rb
 module VagrantClone
   class Command < Vagrant.plugin("2", "command")
     def execute
@@ -114,9 +115,9 @@ properly. To remove this warning, install Vagrant using one of the
 official packages from vagrantup.com.
 
 Hello!
-
 ```
 
 Litrature
+
 https://github.com/galiaf95/vagrant-clone/tree/master/doc
 https://www.noppanit.com/create-simple-vagrant-plugin/
