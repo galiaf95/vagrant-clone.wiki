@@ -3,33 +3,23 @@ Origin: https://www.noppanit.com/create-simple-vagrant-plugin/
 * Install RVM (http://rvm.io)
 * Install bundler
 ```
-#!bash
-
 gem install bundler
 ```
 * Start bundler environment
 ```
-#!bash
-
 rvm gemset create vagrant-clone
 ```
 * Create directory structure with
 ```
-#!bash
-
 bundle gem vagrant-clone
 ```
 * Remove usless files/folders
 ```
-#!bash
-
 rm -r vagrant-clone/bin vagrant-clone/lib
 ```
 * Go to plugin directory 'vagrant-clone' (created on previous step)
 * Edit 'Gemfile' as follows
 ```
-#!ruby
-
 source 'https://rubygems.org'
 
 group :development do
@@ -42,8 +32,6 @@ end
 ```
 * Edit Rakefile
 ```
-#!ruby
-
 require 'rubygems'
 require 'bundler/setup'
 
@@ -52,8 +40,6 @@ Bundler::GemHelper.install_tasks
 * Edit 'vagrant-clone.gemspec' as follows
 
 ```
-#!ruby
-
 # coding: utf-8
 require File.expand_path('../lib/vagrant-clone/version', __FILE__)
 
@@ -80,14 +66,10 @@ end
 ```
 * Create file with source for plugin
 ```
-#!bash
-
 mkdir -p lib/vagrant-clone
 ```
 * And create cource files as follows
 ```
-#!ruby
-
 # lib/vagrant-clone.rb
 module VagrantClone
   class Plugin < Vagrant.plugin("2")
@@ -101,8 +83,6 @@ end
 
 ```
 ```
-#!ruby
-
 # lib/vagrant-clone/version.rb
 module VagrantClone
   VERSION = "0.0.1"
@@ -110,8 +90,6 @@ end
 
 ```
 ```
-#!ruby
-
 # lib/vagrant-clone/command.rb
 module VagrantClone
   class Command < Vagrant.plugin("2", "command")
@@ -125,15 +103,11 @@ end
 
 * After all set, execute (maybe password required for firsl command)
 ```
-#!bash
-
 bundle
 bundle exec vagrant clone
 ```
 Output should be like
 ```
-#!bash
-
 You appear to be running Vagrant outside of the official installers.
 Note that the installers are what ensure that Vagrant has all required
 dependencies, and Vagrant assumes that these dependencies exist. By
