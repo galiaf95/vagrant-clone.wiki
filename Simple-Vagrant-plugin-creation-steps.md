@@ -1,5 +1,3 @@
-Origin: https://www.noppanit.com/create-simple-vagrant-plugin/
-
 * Install RVM (http://rvm.io)
 * Install bundler
 ```
@@ -118,3 +116,7 @@ official packages from vagrantup.com.
 Hello!
 
 ```
+
+Litrature
+https://github.com/galiaf95/vagrant-clone/tree/master/doc
+https://www.noppanit.com/create-simple-vagrant-plugin/
