@@ -5,4 +5,4 @@
 5. Implementation of simple Vagrant plugin (for user interaction, help messages, debug output)
 6. Implementation feature for Docker provider (real working solution for Docker provider)
 7. What to do next (expanding solution for different providers)
-8. How to publish plugin
+8. How to publish Vagrant plugin
