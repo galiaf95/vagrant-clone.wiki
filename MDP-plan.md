@@ -5,4 +5,4 @@
 5. Implementation feature for Docker provider (real working solution for Docker provider)
 6. How it improves time of creating stack of machines (in compare to just creating every machine from scratch)
 7. What to do next (expanding solution for different providers)
-8. How to publish Vagrant plugin _(only for MDP report)_
+8. How to publish Vagrant plugin (try to publish gem http://guides.rubygems.org/make-your-own-gem/) _(only for MDP report)_
